@@ -1,2 +1,2 @@
-# Latihan_Branch
+# Latihan Pribadi Fitur Branch
 Latihan menggunakan fitur branch
